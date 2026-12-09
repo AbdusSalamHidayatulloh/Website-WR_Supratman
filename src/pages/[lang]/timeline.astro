@@ -1,0 +1,34 @@
+---
+import { getCollection } from 'astro:content';
+
+export function getStaticPaths() {
+  return [{ params: { lang: 'id' } }, { params: { lang: 'en' } }];
+}
+
+const { lang } = Astro.params;
+const l = lang as 'id' | 'en';
+const other = l === 'id' ? 'en' : 'id';
+
+const items = (await getCollection('timeline')).sort(
+  (a, b) => a.data.order - b.data.order
+);
+---
+<html lang={l}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{l === 'id' ? 'Timeline Biografi' : 'Biography Timeline'}</title>
+  </head>
+  <body>
+    <a href={`/${other}/timeline`}>{l === 'id' ? 'English' : 'Bahasa Indonesia'}</a>
+    <h1>{l === 'id' ? 'Timeline Biografi W.R. Supratman' : 'W.R. Supratman Biography Timeline'}</h1>
+
+    {items.map((item) => (
+      <section>
+        <h2>{item.data.year}: {item.data.title[l]}</h2>
+        <p>{item.data.summary[l]}</p>
+        <p>{item.data.body[l]}</p>
+      </section>
+    ))}
+  </body>
+</html>

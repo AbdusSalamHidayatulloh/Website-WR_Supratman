@@ -1,0 +1,36 @@
+{
+  "year": 1903,
+  "order": 1,
+  "title": {
+    "id": "Kelahiran W.R. Supratman",
+    "en": "The Birth of W.R. Supratman"
+  },
+  "summary": {
+    "id": "W.R. Supratman lahir pada Maret 1903 dari pasangan Siti Senen dan Djoemeno Senen Kartodikromo.",
+    "en": "W.R. Supratman was born in March 1903 to Siti Senen and Djoemeno Senen Kartodikromo."
+  },
+  "body": {
+    "id": "TULIS SENDIRI: kelahiran, asal ibu (Purworejo), asal ayah (Godean, Yogyakarta), pekerjaan ayah sebagai bintara KNIL.",
+    "en": "WRITE YOUR OWN: birth, mother's origin (Purworejo), father's origin (Godean, Yogyakarta), father's work as a KNIL NCO."
+  },
+  "images": [
+    {
+      "file": "1903-orang-tua.webp",
+      "alt": {
+        "id": "Foto Siti Senen dan Djoemeno Senen Kartodikromo",
+        "en": "Photo of Siti Senen and Djoemeno Senen Kartodikromo"
+      },
+      "caption": {
+        "id": "Ibu dan ayah W.R. Supratman",
+        "en": "W.R. Supratman's mother and father"
+      },
+      "credit": "ISI: sumber foto asli",
+      "permission": "belum diminta"
+    }
+  ],
+  "sources": [
+    "e-ARSIP Dispusip Surabaya",
+    "ISI: sumber kedua (wajib)"
+  ],
+  "verified": false
+}
