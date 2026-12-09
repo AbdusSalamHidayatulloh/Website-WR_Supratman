@@ -1,0 +1,49 @@
+{
+  "year": 1937,
+  "order": 11,
+  "title": {
+    "id": "Bersahabat dengan Dr. Soetomo",
+    "en": "Friendship with Dr. Soetomo"
+  },
+  "summary": {
+    "id": "Di Surabaya, Supratman berkenalan dengan Dr. Soetomo dan kembali aktif di organisasi pergerakan.",
+    "en": "In Surabaya, Supratman befriended Dr. Soetomo and became active again in the national movement."
+  },
+  "body": {
+    "id": "Tahun 1937, W.R. Soepratman mengikuti kakaknya, Roekijem Supratijah ke Surabaya. Di kota inilah, W.R. Soepratman berkenalan dan bersahabat dengan tokoh pergerakan Dr. Soetomo, perkenalannya dengan Dr. Soetomo semakin membangkitkan semangat kebangsaannya. Ia kembali aktif dalam kegiatan pergerakan kebangsaan melalui Parindra, gerakan Kepanduan Bangsa (KBI) dan Surja Wirjawan.",
+    "en": "In 1937, W.R. Soepratman followed his sister Roekijem Supratijah to Surabaya. In this city, W.R. Soepratman was acquainted and getting friendship with a movement figure Dr. Soetomo. His acquaintance raised up his Nationality spirit. He was active again in some National movement, such as Parindra, Kepaduan Bangsa (KBI) and Surja Wirjawan."
+  },
+  "sources": [
+    "e-ARSIP Dispusip Surabaya",
+    "ISI: sumber kedua (wajib)"
+  ],
+  "verified": false,
+  "images": [
+    {
+      "file": "11-01.webp",
+      "alt": {
+        "id": "Bersahabat dengan Dr. Soetomo — Dokumentasi Arsip (11-01.webp)",
+        "en": "Friendship with Dr. Soetomo — Archival Documentation (11-01.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Bersahabat dengan Dr. Soetomo",
+        "en": "E-Archive collection documentation for Friendship with Dr. Soetomo"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    },
+    {
+      "file": "11-02.webp",
+      "alt": {
+        "id": "Bersahabat dengan Dr. Soetomo — Dokumentasi Arsip (11-02.webp)",
+        "en": "Friendship with Dr. Soetomo — Archival Documentation (11-02.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Bersahabat dengan Dr. Soetomo",
+        "en": "E-Archive collection documentation for Friendship with Dr. Soetomo"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    }
+  ]
+}

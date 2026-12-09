@@ -1,0 +1,49 @@
+{
+  "year": 1914,
+  "order": 2,
+  "title": {
+    "id": "Masa Kecil di Makassar",
+    "en": "Childhood in Makassar"
+  },
+  "summary": {
+    "id": "Setelah ibunya wafat, Supratman diasuh kakaknya di Makassar dan bersekolah di sana.",
+    "en": "After his mother passed away, Supratman was raised by his sister in Makassar and studied there."
+  },
+  "body": {
+    "id": "Pada tahun 1914 saat usia 7 tahun sepeninggal ibunda W.R. Soepratman ikut dan tinggal bersama kakak perempuannya, Roekijem Supratijah dan suaminya, Willem M. van Eldik (pribumi asli Jawa) di Makassar. Mereka menuju Makassar dengan menumpang kapal “Van der Wijk”. Van Eldik memberi tambahan nama “Rudolf” kepada W.R. Soepratman dan diakui sebagai anaknya agar bisa didaftarkan di sekolah Eropa – Europees Lagere School. Namun ditolak karena kedapatan bukan anak kandung Van Eldik. W.R. Soepratman kemudian meneruskan pendidikan di Tweede Inlandsche School(Sekolah Angka Dua). Dua tahun selanjutnya, karena rajin belajar bahasa Belanda melalui kursus malam, ia berhasil lulus ujian sebagai pegawai muda (Klein Ambtenaars Examen). Kemahirannya berbahasa Belanda menjadikan W.R. Soepratman menyelesaikan pendidikan guru di Normaal school, Makassar.",
+    "en": "When he was 7 years old in 1914, after his mother passed away, W.R Soepratman lived in Makasar with his sister, Roekijem Supratijah and husband (Willem M. Van Eldik, an indigenous from Java). They went to Makasar by ship “Van der Wijk”. Van Eldik was adding “Rudolf” name to W.R. Soepratman and avowed as his sons in order to register in Europe school – Europees Lagere School. But, he was rejected because he was not biological son from Van Eldik. Then, W.R Soepratman continued his study in Tweede Inlandsche School. Two years later, he passed the test as young employee (Klein Ambtenaars Examen). Because of his proficiency in Dutch language, W.R. Soepratman can complete his teacher's education at Normaal school, Makassar."
+  },
+  "sources": [
+    "e-ARSIP Dispusip Surabaya",
+    "ISI: sumber kedua (wajib)"
+  ],
+  "verified": false,
+  "images": [
+    {
+      "file": "02-01.webp",
+      "alt": {
+        "id": "Masa Kecil di Makassar — Dokumentasi Arsip (02-01.webp)",
+        "en": "Childhood in Makassar — Archival Documentation (02-01.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Masa Kecil di Makassar",
+        "en": "E-Archive collection documentation for Childhood in Makassar"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    },
+    {
+      "file": "02-02.webp",
+      "alt": {
+        "id": "Masa Kecil di Makassar — Dokumentasi Arsip (02-02.webp)",
+        "en": "Childhood in Makassar — Archival Documentation (02-02.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Masa Kecil di Makassar",
+        "en": "E-Archive collection documentation for Childhood in Makassar"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    }
+  ]
+}

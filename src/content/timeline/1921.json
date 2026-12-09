@@ -1,0 +1,62 @@
+{
+  "year": 1921,
+  "order": 3,
+  "title": {
+    "id": "Belajar Biola dan Musik",
+    "en": "Learning the Violin and Music"
+  },
+  "summary": {
+    "id": "Dari kakak iparnya, Supratman belajar biola dan mulai menggubah lagu.",
+    "en": "Taught by his brother-in-law, Supratman learned the violin and began composing."
+  },
+  "body": {
+    "id": "Sewaktu tinggal di Makassar, W.R. Soepratman memperoleh pelajaran musik dari kakak iparnya, Willem M. van Eldik, sehingga pandai bermain biola dan kemudian bisa menggubah lagu. Saat W.R. Soepratman berusia 17 tahun, ia bergabung di kelompok musik yang dipimpin Van Eldik, Black and White Jazz Band sebagai pemain biola.",
+    "en": "When W.R Soepratman lived in Makasar, he got music lesson from his sister’s husband, Willem M. Van Eldik. Therefore, he can play violin well and can create a song. At 17 years old, he joined to musician group as violinist which led by Van Eldik, Black and White Jazz."
+  },
+  "sources": [
+    "e-ARSIP Dispusip Surabaya",
+    "ISI: sumber kedua (wajib)"
+  ],
+  "verified": false,
+  "images": [
+    {
+      "file": "03-02.webp",
+      "alt": {
+        "id": "Belajar Biola dan Musik — Dokumentasi Arsip (03-02.webp)",
+        "en": "Learning the Violin and Music — Archival Documentation (03-02.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Belajar Biola dan Musik",
+        "en": "E-Archive collection documentation for Learning the Violin and Music"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    },
+    {
+      "file": "03-03.webp",
+      "alt": {
+        "id": "Belajar Biola dan Musik — Dokumentasi Arsip (03-03.webp)",
+        "en": "Learning the Violin and Music — Archival Documentation (03-03.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Belajar Biola dan Musik",
+        "en": "E-Archive collection documentation for Learning the Violin and Music"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    },
+    {
+      "file": "03-01.webp",
+      "alt": {
+        "id": "Belajar Biola dan Musik — Dokumentasi Arsip (03-01.webp)",
+        "en": "Learning the Violin and Music — Archival Documentation (03-01.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Belajar Biola dan Musik",
+        "en": "E-Archive collection documentation for Learning the Violin and Music"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    }
+  ]
+}

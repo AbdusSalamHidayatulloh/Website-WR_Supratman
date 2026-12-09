@@ -1,0 +1,36 @@
+{
+  "year": 1925,
+  "order": 5,
+  "title": {
+    "id": "Pindah ke Jakarta",
+    "en": "Moving to Jakarta"
+  },
+  "summary": {
+    "id": "Supratman bekerja di kantor berita Alpina di Jakarta, yang kemudian tutup karena masalah keuangan.",
+    "en": "Supratman worked at the Alpina news agency in Jakarta, which later closed due to financial problems."
+  },
+  "body": {
+    "id": "Tahun 1925, W.R. Soepratman pindah ke Jakarta dan bekerja di kantor berita “Alpina” pimpinan Parada Harahap. Setelah kantor berita “Alpina” tutup akibat masalah keuangan.",
+    "en": "At the year of 1925, W.R Soepratman moved to Jakarta and worked in “Alpina” news office which was led by Parada Harahap. After that, “Alpina” news office bankrupt because financial problem."
+  },
+  "sources": [
+    "e-ARSIP Dispusip Surabaya",
+    "ISI: sumber kedua (wajib)"
+  ],
+  "verified": false,
+  "images": [
+    {
+      "file": "05-01.webp",
+      "alt": {
+        "id": "Pindah ke Jakarta — Dokumentasi Arsip (05-01.webp)",
+        "en": "Moving to Jakarta — Archival Documentation (05-01.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Pindah ke Jakarta",
+        "en": "E-Archive collection documentation for Moving to Jakarta"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    }
+  ]
+}

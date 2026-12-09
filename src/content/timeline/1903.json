@@ -10,22 +10,61 @@
     "en": "W.R. Supratman was born in March 1903 to Siti Senen and Djoemeno Senen Kartodikromo."
   },
   "body": {
-    "id": "TULIS SENDIRI: kelahiran, asal ibu (Purworejo), asal ayah (Godean, Yogyakarta), pekerjaan ayah sebagai bintara KNIL.",
-    "en": "WRITE YOUR OWN: birth, mother's origin (Purworejo), father's origin (Godean, Yogyakarta), father's work as a KNIL NCO."
+    "id": "W. R. Soepratman dilahirkan pada bulan Maret 1903. Ibunya, Siti Senen (Mbok Senen), berasal dari Purworejo. Sedangkan ayahnya, Djoemeno Senen Kartodikromo (Sastrodihardjo)—seorang bintara Tentara Kerajaan Hindia Belanda (Koninklijke Nederlands-Indische Leger)—berasal dari Godean, Yogyakarta.",
+    "en": "W. R. Soepratman was born in March 1903. His mother, Siti Senen (Mbok Senen), was from Purworejo and his father, Djoemeno Senen Kartodikromo (Sastrodihardjo)—a KNIL (Koninklijke Nederlands-Indische Leger) NCO—was from Godean, Yogyakarta."
   },
   "images": [
     {
-      "file": "1903-orang-tua.webp",
+      "file": "01-01.webp",
       "alt": {
-        "id": "Foto Siti Senen dan Djoemeno Senen Kartodikromo",
-        "en": "Photo of Siti Senen and Djoemeno Senen Kartodikromo"
+        "id": "Kelahiran W.R. Supratman — Dokumentasi Arsip (01-01.webp)",
+        "en": "The Birth of W.R. Supratman — Archival Documentation (01-01.webp)"
       },
       "caption": {
-        "id": "Ibu dan ayah W.R. Supratman",
-        "en": "W.R. Supratman's mother and father"
+        "id": "Dokumentasi koleksi E-Arsip untuk Kelahiran W.R. Supratman",
+        "en": "E-Archive collection documentation for The Birth of W.R. Supratman"
       },
-      "credit": "ISI: sumber foto asli",
-      "permission": "belum diminta"
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    },
+    {
+      "file": "00-01.webp",
+      "alt": {
+        "id": "Kelahiran W.R. Supratman — Dokumentasi Arsip (00-01.webp)",
+        "en": "The Birth of W.R. Supratman — Archival Documentation (00-01.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Kelahiran W.R. Supratman",
+        "en": "E-Archive collection documentation for The Birth of W.R. Supratman"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    },
+    {
+      "file": "00-02.webp",
+      "alt": {
+        "id": "Kelahiran W.R. Supratman — Dokumentasi Arsip (00-02.webp)",
+        "en": "The Birth of W.R. Supratman — Archival Documentation (00-02.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Kelahiran W.R. Supratman",
+        "en": "E-Archive collection documentation for The Birth of W.R. Supratman"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    },
+    {
+      "file": "00-03.webp",
+      "alt": {
+        "id": "Kelahiran W.R. Supratman — Dokumentasi Arsip (00-03.webp)",
+        "en": "The Birth of W.R. Supratman — Archival Documentation (00-03.webp)"
+      },
+      "caption": {
+        "id": "Dokumentasi koleksi E-Arsip untuk Kelahiran W.R. Supratman",
+        "en": "E-Archive collection documentation for The Birth of W.R. Supratman"
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
     }
   ],
   "sources": [

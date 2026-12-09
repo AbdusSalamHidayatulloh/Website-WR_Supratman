@@ -1,0 +1,62 @@
+{
+  "year": 1928,
+  "order": 13,
+  "title": {
+    "id": "Warisan: Publikasi dan Rekaman Indonesia Raya",
+    "en": "Legacy: Publication and Recordings of Indonesia Raya"
+  },
+  "summary": {
+    "id": "Naskah asli Indonesia Raya pertama kali terbit di surat kabar Sin Po pada 10 November 1928 dan berkembang dalam berbagai versi rekaman.",
+    "en": "The original score of Indonesia Raya was first published in the newspaper Sin Po on November 10, 1928, and later preserved in early and keroncong recordings."
+  },
+  "body": {
+    "id": "Setelah diperdengarkan secara instrumental pada penutupan Kongres Pemuda Kedua, naskah asli lagu \"Indonesia Raya\" pertama kali dipublikasikan secara luas melalui surat kabar Tionghoa berbahasa Melayu, Sin Po, edisi 10 November 1928.\n\nPublikasi cetak tersebut mempermudah para pemuda dan organisasi pergerakan di berbagai daerah untuk mempelajari nada dan liriknya. Dalam arsip dokumentasi sejarah, lagu ini juga tercatat dalam rekaman versi lama (tempo awal) serta aransemen versi keroncong yang turut memperkenalkan semangat kebangsaan kepada masyarakat luas.",
+    "en": "Following its instrumental premiere at the closing of the Second Youth Congress, the original score and lyrics of \"Indonesia Raya\" were first published widely in the Malay-language Chinese-Indonesian newspaper Sin Po on November 10, 1928.\n\nThis printed publication enabled youth groups and nationalist organizations across the archipelago to learn the melody and lyrics. Historical archives also preserve both the early tempo recording and a keroncong arrangement that helped popularize the anthem among the wider public."
+  },
+  "images": [
+    {
+      "file": "12-06.webp",
+      "alt": {
+        "id": "Kliping terbitan asli lagu Indonesia Raya di surat kabar Sin Po edisi 10 November 1928",
+        "en": "Original newspaper clipping of Indonesia Raya published in Sin Po on November 10, 1928"
+      },
+      "caption": {
+        "id": "Terbitan asli lagu Indonesia Raya di surat kabar Sin Po, edisi 10 November 1928.",
+        "en": "Original publication of Indonesia Raya in the newspaper Sin Po, November 10, 1928 edition."
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    },
+    {
+      "file": "07-03.webp",
+      "alt": {
+        "id": "Biola W.R. Supratman",
+        "en": "W.R. Supratman's violin"
+      },
+      "caption": {
+        "id": "Dokumentasi biola yang digunakan W.R. Supratman saat memperkenalkan lagu Indonesia Raya.",
+        "en": "Documentation of the violin used by W.R. Supratman when introducing Indonesia Raya."
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    },
+    {
+      "file": "12-07.webp",
+      "alt": {
+        "id": "Dokumentasi arsip rekaman dan partitur Indonesia Raya versi lama dan keroncong",
+        "en": "Archival documentation of early and keroncong recordings and scores of Indonesia Raya"
+      },
+      "caption": {
+        "id": "Arsip dokumentasi rekaman lagu Indonesia Raya versi lama dan versi keroncong.",
+        "en": "Archival documentation of the early version and keroncong version of Indonesia Raya."
+      },
+      "credit": "e-ARSIP Dispusip Kota Surabaya",
+      "permission": "dokumentasi arsip publik"
+    }
+  ],
+  "sources": [
+    "e-ARSIP Dispusip Kota Surabaya (sec-13)",
+    "Panel Informasi Museum W.R. Supratman Surabaya"
+  ],
+  "verified": true
+}
